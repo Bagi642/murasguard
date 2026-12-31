@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "murasguard",
+  "version": "${version}",
+  "name": "MurasGuard",
+  "description": "A small server-side mod that adds a craftable compass pointing to the nearest player.",
+  "environment": "server",
+  "entrypoints": {
+    "main": ["kg.muras.MurasGuard"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "fabric-api": "*",
+    "java": ">=25"
+  }
+}
