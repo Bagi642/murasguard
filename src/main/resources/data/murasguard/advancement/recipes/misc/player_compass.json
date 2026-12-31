@@ -1,0 +1,29 @@
+{
+  "criteria": {
+    "has_compass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": ["minecraft:compass"]}]}
+    },
+    "has_nether_star": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": ["minecraft:nether_star"]}]}
+    },
+    "has_diamond": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": ["minecraft:diamond"]}]}
+    },
+    "has_redstone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": ["minecraft:redstone"]}]}
+    }
+  },
+  "requirements": [
+    ["has_compass"],
+    ["has_nether_star"],
+    ["has_diamond"],
+    ["has_redstone"]
+  ],
+  "rewards": {
+    "recipes": ["murasguard:player_compass"]
+  }
+}

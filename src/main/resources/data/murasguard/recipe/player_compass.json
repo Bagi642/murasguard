@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "murasguard",
+  "show_notification": true,
+  "pattern": [
+    " N ",
+    "DCD",
+    " R "
+  ],
+  "key": {
+    "N": "minecraft:nether_star",
+    "D": "minecraft:diamond",
+    "C": "minecraft:compass",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "minecraft:compass",
+    "count": 1,
+    "components": {
+      "minecraft:custom_name": {"text": "Компас игроков", "italic": false},
+      "minecraft:custom_data": {"murasguard": 1}
+    }
+  }
+}
